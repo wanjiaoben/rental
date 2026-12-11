@@ -2,7 +2,7 @@ const T = {
   en: {
     // Meta
     pageTitle: "Okinawa Car Rental & Road Trip Guide | rentacar.nice.okinawa",
-    metaDesc: "Rent a car in Okinawa and discover hidden beaches, scenic drives, local restaurants and unforgettable experiences. English & Chinese support. Local team.",
+    metaDesc: "Vehicles are provided by partner rental companies in Okinawa. We introduce and recommend providers and help you contact them. Explore local beaches and routes.",
 
     // Nav
     navContact: "Contact Us",
@@ -35,7 +35,7 @@ const T = {
     servicesTitle: "Getting Around<br><em>Okinawa</em>",
     servicesDesc: "From the airport to hidden beaches — we handle your transportation so you can focus on exploring.",
     s1Title: "Car Rental",
-    s1Desc: "We compare rates across top local rental companies and help you book the right car — economy, compact, or family SUV.",
+    s1Desc: "Vehicles are provided by partner rental companies. We introduce and recommend providers and help you contact them. We compare rates across top local rental companies and help you book the right car — economy, compact, or family SUV.",
     s1Tag: "Bilingual Booking",
     s2Title: "Airport Transfer",
     s2Desc: "Door-to-door pickup and drop-off between Naha Airport and your hotel or Airbnb. Comfortable, punctual, stress-free.",
@@ -147,7 +147,7 @@ const T = {
 
   zh: {
     pageTitle: "冲绳租车 & 自驾游攻略 | rentacar.nice.okinawa",
-    metaDesc: "冲绳租车、机场接送、包车司机，附隐藏海滩、美食推荐、自驾路线攻略。中英双语本地团队。",
+    metaDesc: "冲绳合作租车公司提供车辆，我们介绍推荐并协助联系。另有机场接送、包车司机及自驾路线资讯。",
 
     navContact: "联系我们",
 
@@ -176,7 +176,7 @@ const T = {
     servicesTitle: "冲绳<em>出行服务</em>",
     servicesDesc: "从机场到隐藏海滩，我们负责你的交通，让你专注探索。",
     s1Title: "代订租车",
-    s1Desc: "对接本地各大租车公司，帮你比价选车，经济型、紧凑型或家庭SUV，轻松搞定。",
+    s1Desc: "车辆由合作租车公司提供，我们提供介绍推荐并协助联系。 对接本地各大租车公司，帮你比价选车，经济型、紧凑型或家庭SUV，轻松搞定。",
     s1Tag: "中英双语预订",
     s2Title: "机场接送",
     s2Desc: "那霸机场 ↔ 酒店/民宿，点对点接送，舒适准时，省心省力。",
@@ -282,7 +282,7 @@ const T = {
 
   zht: {
     pageTitle: "沖繩租車 & 自駕遊攻略 | rentacar.nice.okinawa",
-    metaDesc: "沖繩租車、機場接送、包車司機，附隱藏海灘、美食推薦、自駕路線攻略。中英雙語本地團隊。",
+    metaDesc: "沖繩合作租車公司提供車輛，我們介紹推薦並協助聯絡。另有機場接送、包車司機及自駕路線資訊。",
 
     navContact: "聯繫我們",
 
@@ -311,7 +311,7 @@ const T = {
     servicesTitle: "沖繩<em>出行服務</em>",
     servicesDesc: "從機場到隱藏海灘，我們負責你的交通，讓你專注探索。",
     s1Title: "代訂租車",
-    s1Desc: "對接本地各大租車公司，幫你比價選車，經濟型、緊湊型或家庭SUV，輕鬆搞定。",
+    s1Desc: "車輛由合作租車公司提供，我們提供介紹推薦並協助聯絡。 對接本地各大租車公司，幫你比價選車，經濟型、緊湊型或家庭SUV，輕鬆搞定。",
     s1Tag: "中英雙語預訂",
     s2Title: "機場接送",
     s2Desc: "那霸機場 ↔ 飯店/民宿，點對點接送，舒適準時，省心省力。",
