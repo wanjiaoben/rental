@@ -38,3 +38,6 @@ HB-372 / BR-2026-051 (2026-11-25): approved four-language Tomigusuku Route 331 n
 HB-390 / BR-2026-054 (2026-11-26)：仅新增机场与邮轮接送新闻卡，四语链主站，ko/th沿现有英文回退；旧卡及组件逻辑保留。
 
 Duet-1211-54 (2026-12-11, B content): verified company-source copy candidate only; localized qualification / operator identity / partner-rental wording as applicable. No production release, price, payment, entitlement, form, configuration or data changes. Await final-copy approval.
+
+
+BR-2026-080 · 2026-12-14：已审定二世古安全新闻及既有入口候选；保留历史公告日期，临发核第3号仍场外关闭。仅内容，无程序/支付/预授权变更，待公网核验。
